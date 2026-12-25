@@ -3,3 +3,4 @@ passwords.txt
 *.log
 node.modules/
 !important.log
+about.html
